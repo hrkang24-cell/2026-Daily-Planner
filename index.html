@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#FAF9F6" />
+    <title>2026</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              stone: {
+                50: 'var(--theme-bg)',        // Dynamic Background
+                100: 'var(--theme-bg-alt)',   // Slight contrast
+                200: 'var(--theme-border)',   // Borders
+                300: 'var(--theme-text-sub)', // Muted text (lighter)
+                400: 'var(--theme-text-sub)', // Muted text
+                500: '#78716C',
+                600: '#57534E',
+                700: 'var(--theme-text-main)', // Main Text
+                800: 'var(--theme-text-main)', // Main Text (darker)
+                900: 'var(--theme-accent)',    // Accent/Key elements
+              },
+            },
+            fontFamily: {
+              serif: ['var(--font-serif)', 'serif'],
+              sans: ['var(--font-sans)', 'sans-serif'],
+            },
+            borderRadius: {
+              sm: 'var(--shape-radius)',
+              md: 'calc(var(--shape-radius) + 4px)',
+              full: '9999px',
+            }
+          },
+        },
+      }
+    </script>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lora:ital@0;1&family=Cinzel&family=Lato:wght@300;400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        /* Default Theme (The "2026" Original) */
+        --theme-bg: #FAF9F6;
+        --theme-bg-alt: #F5F5F4;
+        --theme-border: #E7E5E4;
+        --theme-text-main: #292524;
+        --theme-text-sub: #A8A29E;
+        --theme-accent: #1C1917;
+        
+        --font-serif: "Playfair Display";
+        --font-sans: "Inter";
+        --font-sub: "Inter"; /* For font 3 */
+        
+        --shape-radius: 2px;
+      }
+
+      body {
+        background-color: var(--theme-bg);
+        color: var(--theme-text-main);
+        transition: background-color 1s ease, color 1s ease;
+      }
+      /* Custom Scrollbar for minimalistic feel */
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--theme-border);
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--theme-text-sub);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.33.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

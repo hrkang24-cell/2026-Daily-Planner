@@ -1,0 +1,7 @@
+{
+  "name": "Hannah Daily Log ",
+  "description": "A minimal, private daily planning assistant focused on emotional clarity and intentional living.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
